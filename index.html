@@ -1,0 +1,1793 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AERO STORE // Stars, Premium & Telegram Gifts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-base: #03070a;
+      --bg-surface: rgba(7, 17, 22, 0.84);
+      --bg-card: rgba(10, 24, 30, 0.74);
+      --bg-card-hover: rgba(14, 34, 42, 0.9);
+      --bg-input: rgba(4, 11, 15, 0.94);
+      --line: rgba(16, 185, 129, 0.22);
+      --line-cyan: rgba(6, 182, 212, 0.45);
+      --line-bright: rgba(52, 211, 153, 0.58);
+      --cyan: #06b6d4;
+      --cyan-neon: #22d3ee;
+      --emerald: #10b981;
+      --neon: #34d399;
+      --mint: #a7f3d0;
+      --grad-brand: linear-gradient(135deg, #22d3ee 0%, #34d399 50%, #10b981 100%);
+      --glow-sm: 0 0 18px rgba(34, 211, 238, 0.2), 0 0 22px rgba(16, 185, 129, 0.18);
+      --glow-md: 0 0 36px rgba(34, 211, 238, 0.25), 0 0 42px rgba(16, 185, 129, 0.22);
+      --danger: #ef4444;
+      --danger-bg: rgba(239, 68, 68, 0.14);
+      --danger-line: rgba(239, 68, 68, 0.42);
+      --warn: #eab308;
+      --warn-bg: rgba(234, 179, 8, 0.14);
+      --text-main: #ecfdf5;
+      --text-sub: #94b8be;
+      --text-dim: #5c7f87;
+      --r-xl: 24px;
+      --r-lg: 18px;
+      --r-md: 12px;
+      --r-sm: 9px;
+      --shadow-card: 0 14px 38px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(167, 243, 208, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      min-height: 100%;
+      background: var(--bg-base);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* ================= QORA FON + KO'K-YASHIL YORUG'LIK ================= */
+    .bg-canvas {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background:
+        radial-gradient(ellipse 62% 45% at 10% 8%, rgba(6, 182, 212, 0.22), transparent 65%),
+        radial-gradient(ellipse 58% 45% at 90% 12%, rgba(16, 185, 129, 0.20), transparent 65%),
+        radial-gradient(ellipse 70% 50% at 50% 100%, rgba(34, 211, 238, 0.14), transparent 72%),
+        linear-gradient(180deg, #020608 0%, #040c10 50%, #020507 100%);
+    }
+
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background-image:
+        linear-gradient(to right, rgba(34, 211, 238, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(52, 211, 153, 0.04) 1px, transparent 1px);
+      background-size: 40px 40px;
+      mask-image: radial-gradient(circle at 50% 35%, #000 30%, transparent 88%);
+      pointer-events: none;
+    }
+
+    .bg-beam {
+      position: fixed;
+      top: -170px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 780px;
+      height: 320px;
+      background: radial-gradient(circle, rgba(34, 211, 238, 0.20), rgba(16, 185, 129, 0.14) 55%, transparent 72%);
+      filter: blur(55px);
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    code, pre, .mono { font-family: 'JetBrains Mono', monospace; }
+    .hidden { display: none !important; }
+
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: rgba(4, 10, 14, 0.7); }
+    ::-webkit-scrollbar-thumb { background: linear-gradient(180deg, var(--cyan), var(--emerald)); border-radius: 999px; }
+
+    /* ================= BUTTONS & INPUTS ================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: var(--r-md);
+      border: 1px solid transparent;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .btn:active { transform: scale(0.98); }
+
+    .btn-neon {
+      background: var(--grad-brand);
+      color: #021210;
+      border-color: rgba(167, 243, 208, 0.55);
+      box-shadow: var(--glow-sm);
+    }
+
+    .btn-neon:hover {
+      filter: brightness(1.08);
+      box-shadow: var(--glow-md);
+    }
+
+    .btn-soft {
+      background: rgba(11, 28, 35, 0.85);
+      color: var(--text-main);
+      border-color: var(--line);
+    }
+
+    .btn-soft:hover {
+      border-color: var(--cyan-neon);
+      background: rgba(15, 39, 48, 0.95);
+      color: var(--cyan-neon);
+    }
+
+    .btn-red {
+      background: var(--danger-bg);
+      color: #fca5a5;
+      border-color: var(--danger-line);
+    }
+
+    .btn-red:hover { background: rgba(239, 68, 68, 0.25); color: #fff; }
+    .btn-xs { padding: 6px 11px; font-size: 12px; border-radius: var(--r-sm); }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 12px;
+      text-align: left;
+    }
+
+    .field label { font-size: 12px; font-weight: 600; color: var(--text-sub); }
+
+    .ctrl {
+      width: 100%;
+      background: var(--bg-input);
+      border: 1px solid var(--line);
+      border-radius: var(--r-md);
+      padding: 11px 13px;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 13.5px;
+      outline: none;
+      transition: border-color 0.18s, box-shadow 0.18s;
+    }
+
+    .ctrl:focus {
+      border-color: var(--cyan-neon);
+      box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.16);
+    }
+
+    textarea.ctrl { min-height: 96px; resize: vertical; line-height: 1.5; }
+
+    /* ================= AUTH SCREEN ================= */
+    .auth-wrap {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .auth-panel {
+      width: 100%;
+      max-width: 460px;
+      background: var(--bg-surface);
+      border: 1px solid var(--line-cyan);
+      border-radius: var(--r-xl);
+      padding: 34px 28px;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.85), var(--glow-md);
+      backdrop-filter: blur(22px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .auth-panel::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 12%; right: 12%; height: 2px;
+      background: var(--grad-brand);
+      box-shadow: 0 0 20px var(--cyan-neon);
+    }
+
+    .pill-live {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: rgba(34, 211, 238, 0.1);
+      border: 1px solid var(--line-cyan);
+      color: var(--cyan-neon);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .dot-pulse {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--neon);
+      box-shadow: 0 0 12px var(--neon);
+      animation: pulseAnim 1.8s infinite ease-in-out;
+    }
+
+    @keyframes pulseAnim {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.32); opacity: 0.45; }
+    }
+
+    .auth-h1 {
+      font-size: 29px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    .auth-h1 span {
+      background: var(--grad-brand);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .auth-desc {
+      color: var(--text-sub);
+      font-size: 13.5px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .perk-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .perk-item {
+      background: rgba(5, 14, 18, 0.8);
+      border: 1px solid var(--line);
+      border-radius: var(--r-md);
+      padding: 10px 8px;
+      text-align: center;
+    }
+
+    .perk-item strong { display: block; color: var(--cyan-neon); font-size: 14px; font-weight: 800; }
+    .perk-item span { font-size: 11px; color: var(--text-dim); }
+
+    /* ================= WORKSPACE SHELL ================= */
+    .shell { display: grid; grid-template-columns: 266px 1fr; min-height: 100vh; }
+
+    .rail {
+      background: var(--bg-surface);
+      border-right: 1px solid var(--line);
+      backdrop-filter: blur(20px);
+      padding: 20px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+    }
+
+    .rail-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 4px 10px 16px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand-mark { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 800; letter-spacing: 0.03em; }
+
+    .brand-hex {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: linear-gradient(135deg, rgba(34, 211, 238, 0.22), rgba(16, 185, 129, 0.26));
+      border: 1px solid var(--line-cyan);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--cyan-neon);
+      box-shadow: var(--glow-sm);
+    }
+
+    .brand-mark em {
+      font-style: normal;
+      background: var(--grad-brand);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .rail-sec {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--text-dim);
+      padding: 12px 12px 5px;
+    }
+
+    .nav-item {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 11px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-sub);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.16s ease;
+    }
+
+    .nav-item:hover {
+      color: var(--text-main);
+      background: rgba(34, 211, 238, 0.08);
+      border-color: rgba(34, 211, 238, 0.18);
+    }
+
+    .nav-item.active {
+      color: var(--cyan-neon);
+      background: linear-gradient(90deg, rgba(34, 211, 238, 0.18), rgba(16, 185, 129, 0.04));
+      border-color: var(--line-cyan);
+      box-shadow: inset 3px 0 0 var(--cyan-neon), var(--glow-sm);
+    }
+
+    .main-col { display: flex; flex-direction: column; min-width: 0; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 25;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 14px 26px;
+      background: rgba(3, 10, 14, 0.8);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(18px);
+    }
+
+    .topbar-l { display: flex; align-items: center; gap: 12px; }
+
+    .burger {
+      display: none;
+      width: 38px; height: 38px; border-radius: 10px;
+      border: 1px solid var(--line);
+      background: var(--bg-card);
+      color: var(--cyan-neon);
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .topbar-r { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+    .metric-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      font-size: 12.5px;
+      color: var(--text-sub);
+    }
+
+    .metric-pill strong { color: var(--neon); font-weight: 700; }
+
+    .profile-chip {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 4px 13px 4px 5px;
+      border-radius: 999px;
+      background: rgba(9, 24, 30, 0.92);
+      border: 1px solid var(--line-cyan);
+    }
+
+    .pfp {
+      width: 30px; height: 30px; border-radius: 50%;
+      background: var(--grad-brand);
+      color: #021210;
+      font-weight: 800;
+      font-size: 13px;
+      display: flex; align-items: center; justify-content: center;
+    }
+
+    .container { width: 100%; max-width: 1240px; margin: 0 auto; padding: 26px; }
+
+    .alert-maint {
+      background: var(--warn-bg);
+      border: 1px solid rgba(234, 179, 8, 0.45);
+      color: #fef08a;
+      padding: 13px 16px;
+      border-radius: var(--r-md);
+      margin-bottom: 20px;
+      font-size: 13.5px;
+    }
+
+    .page-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .page-head h1 {
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      background: linear-gradient(90deg, #ecfdf5, #a7f3d0, #67e8f9);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .page-head p { color: var(--text-sub); font-size: 13.5px; margin-top: 4px; }
+    .row-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 18px;
+      margin-bottom: 20px;
+    }
+
+    .surface {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: var(--r-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+      backdrop-filter: blur(16px);
+      transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+    }
+
+    .surface:hover {
+      border-color: var(--line-cyan);
+      background: var(--bg-card-hover);
+      box-shadow: var(--shadow-card), 0 0 28px rgba(34, 211, 238, 0.08);
+    }
+
+    .surface-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-sub);
+      margin-bottom: 10px;
+    }
+
+    .kpi-num {
+      font-size: 27px;
+      font-weight: 800;
+      color: var(--neon);
+      text-shadow: 0 0 20px rgba(52, 211, 153, 0.28);
+    }
+
+    .kpi-sub { margin-top: 6px; font-size: 12.5px; color: var(--text-dim); }
+
+    /* ================= PRODUCT CARDS (STARS, PREMIUM, GIFTS) ================= */
+    .pkg-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .pkg-card {
+      background: linear-gradient(165deg, rgba(13, 33, 41, 0.88), rgba(6, 15, 20, 0.94));
+      border: 1px solid var(--line);
+      border-radius: var(--r-lg);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .pkg-card:hover, .pkg-card.selected {
+      border-color: var(--cyan-neon);
+      box-shadow: var(--shadow-card), var(--glow-sm);
+      transform: translateY(-2px);
+    }
+
+    .pkg-tag {
+      display: inline-block;
+      width: fit-content;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      background: rgba(34, 211, 238, 0.14);
+      color: var(--cyan-neon);
+      border: 1px solid rgba(34, 211, 238, 0.35);
+    }
+
+    .pkg-title { font-size: 18px; font-weight: 800; }
+    .pkg-price { font-size: 19px; font-weight: 800; color: var(--neon); font-family: 'JetBrains Mono', monospace; }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+
+    .badge-ok { background: rgba(52, 211, 153, 0.15); color: var(--neon); border: 1px solid rgba(52, 211, 153, 0.45); }
+    .badge-wait { background: var(--warn-bg); color: #fde047; border: 1px solid rgba(234, 179, 8, 0.45); }
+    .badge-no { background: var(--danger-bg); color: #fca5a5; border: 1px solid var(--danger-line); }
+
+    .list-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: var(--r-md);
+      background: rgba(4, 12, 16, 0.8);
+      border: 1px solid var(--line);
+      margin-bottom: 10px;
+    }
+    .list-row:last-child { margin-bottom: 0; }
+
+    .tbl-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { padding: 11px 12px; border-bottom: 1px solid rgba(34, 211, 238, 0.11); text-align: left; }
+    th { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
+
+    .admin-toolbar {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 9px;
+      margin-bottom: 18px;
+    }
+
+    .toast-stack {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .toast-msg {
+      background: rgba(7, 22, 28, 0.96);
+      border: 1px solid var(--cyan-neon);
+      color: var(--text-main);
+      padding: 12px 16px;
+      border-radius: var(--r-md);
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.7), var(--glow-sm);
+      animation: toastUp 0.22s ease;
+    }
+
+    .toast-msg.error { border-color: var(--danger-line); color: #fecaca; }
+
+    @keyframes toastUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 920px) {
+      .shell { grid-template-columns: 1fr; }
+      .rail {
+        position: fixed;
+        left: -280px; top: 0; bottom: 0;
+        width: 268px; z-index: 120;
+        transition: left 0.24s ease;
+      }
+      .rail.open { left: 0; box-shadow: 16px 0 48px rgba(0, 0, 0, 0.85); }
+      .burger { display: inline-flex; align-items: center; justify-content: center; }
+      .container { padding: 18px 14px; }
+      .topbar { padding: 12px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-canvas"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-beam"></div>
+  <div class="toast-stack" id="toast-stack"></div>
+
+  <!-- ================= KIRISH / RO'YXATDAN O'TISH ================= -->
+  <section id="auth-view" class="auth-wrap">
+    <div class="auth-panel">
+      <div class="pill-live"><span class="dot-pulse"></span> AERO DIGITAL STORE</div>
+      <h1 class="auth-h1">Stars, Premium & <span>Gift Market</span></h1>
+      <p class="auth-desc">
+        Telegram Stars, Premium obuna va noyob Telegram Giftlarni eng arzon narxda va soniyalar ichida avtomatik xarid qiling.
+      </p>
+
+      <div class="perk-strip">
+        <div class="perk-item"><strong>⚡ 5 sek</strong><span>Avto yetkazish</span></div>
+        <div class="perk-item"><strong>💎 100%</strong><span>Rasmiy API</span></div>
+        <div class="perk-item"><strong>🛡 24/7</strong><span>Kafolat & Yordam</span></div>
+      </div>
+
+      <form id="auth-form">
+        <div class="field">
+          <label for="inp-name">Ismingiz</label>
+          <input id="inp-name" type="text" class="ctrl" value="Bekhruz" placeholder="Ismingiz" required />
+        </div>
+        <div class="field">
+          <label for="inp-tg">Telegram Username (@username)</label>
+          <input id="inp-tg" type="text" class="ctrl" value="@bhrz_x" placeholder="@username" required />
+        </div>
+        <button type="submit" class="btn btn-neon" style="width:100%;">
+          🚀 Do‘konga kirish
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= ASOSIY PLATFORM ================= -->
+  <div id="app-view" class="shell hidden">
+    <aside id="rail" class="rail">
+      <div class="rail-head">
+        <div class="brand-mark">
+          <div class="brand-hex">✦</div>
+          <span>AERO<em>STORE</em></span>
+        </div>
+        <button type="button" class="btn btn-soft btn-xs" id="rail-close" style="display:none;">✕</button>
+      </div>
+
+      <div class="rail-sec">Do‘kon & Xizmatlar</div>
+      <button class="nav-item active" data-tab="stars">⭐ Stars olish</button>
+      <button class="nav-item" data-tab="premium">💎 Premium olish</button>
+      <button class="nav-item" data-tab="gifts">🎁 Gift olish</button>
+
+      <div class="rail-sec">Mening Hisobim</div>
+      <button class="nav-item" data-tab="topup">💳 Hisob to‘ldirish</button>
+      <button class="nav-item" data-tab="orders">🧾 Buyurtmalar & To‘lovlar</button>
+      <button class="nav-item" data-tab="promo">🎟 Promo-kod & Referal</button>
+      <button class="nav-item" data-tab="messages">💬 Xabarlar <span id="msg-badge" class="pkg-tag" style="margin-left:auto;">0</span></button>
+
+      <div class="rail-sec" id="admin-sec-title">Boshqaruv</div>
+      <button class="nav-item" data-tab="admin" id="admin-nav-item">🛠 Admin Panel</button>
+
+      <div style="margin-top:auto;padding-top:14px;border-top:1px solid var(--line);">
+        <button type="button" class="btn btn-red btn-xs" id="signout-btn" style="width:100%;">🚪 Chiqish</button>
+      </div>
+    </aside>
+
+    <div class="main-col">
+      <header class="topbar">
+        <div class="topbar-l">
+          <button type="button" class="burger" id="rail-open">☰</button>
+          <div>
+            <div class="mono" style="font-size:11.5px;color:var(--cyan-neon);font-weight:700;">● API AVTO-YETKAZISH YOQILGAN</div>
+            <div style="font-size:12.5px;color:var(--text-sub);">Stars · Premium · NFT & Oddiy Giftlar</div>
+          </div>
+        </div>
+
+        <div class="topbar-r">
+          <div class="metric-pill">💳 Balans: <strong id="hdr-bal">0 so'm</strong></div>
+          <div class="metric-pill">⭐ Rate: <strong id="hdr-rate">240 so'm</strong></div>
+          <div class="profile-chip">
+            <div class="pfp" id="hdr-pfp">B</div>
+            <div>
+              <div style="font-size:12.5px;font-weight:700;" id="hdr-name">Bekhruz</div>
+              <div style="font-size:11px;color:var(--text-dim);" id="hdr-tg">@bhrz_x</div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="container">
+        <div id="maint-alert" class="alert-maint hidden">
+          🔧 <b>Texnik ishlar rejimi yoqilgan.</b> Buyurtmalar qabuli vaqtincha to‘xtatilgan.
+        </div>
+
+        <!-- 1. STARS OLISH -->
+        <section id="tab-stars" class="page-tab">
+          <div class="page-head">
+            <div>
+              <h1>⭐ Telegram Stars Olish</h1>
+              <p>O‘zingizga yoki do‘stingizga istalgan miqdorda Stars yuboring. Minimal: 50 Stars.</p>
+            </div>
+            <div class="metric-pill">1 Star = <strong id="stars-unit-price">240 so'm</strong></div>
+          </div>
+
+          <div class="pkg-grid" id="stars-packages"></div>
+
+          <div class="grid-2">
+            <div class="surface">
+              <div class="surface-title">Buyurtma ma’lumotlari</div>
+              <form id="stars-form">
+                <div class="field">
+                  <label for="st-user">Qabul qiluvchi Telegram @username</label>
+                  <input id="st-user" type="text" class="ctrl" placeholder="@username" required />
+                </div>
+                <div class="field">
+                  <label for="st-qty">Stars miqdori (50 — 100 000)</label>
+                  <input id="st-qty" type="number" min="50" max="100000" value="100" class="ctrl" required />
+                </div>
+                <div class="list-row" style="margin-bottom:14px;">
+                  <span style="color:var(--text-sub);font-size:13px;">To‘lanadigan summa:</span>
+                  <strong class="mono" style="font-size:18px;color:var(--cyan-neon);" id="st-total">24 000 so'm</strong>
+                </div>
+                <button type="submit" class="btn btn-neon" style="width:100%;">⚡ Stars sotib olish</button>
+              </form>
+            </div>
+
+            <div class="surface">
+              <div class="surface-title">Nega aynan biz?</div>
+              <div style="display:grid;gap:11px;font-size:13.5px;color:var(--text-sub);line-height:1.6;">
+                <div class="list-row"><span>🚀 <b>Tezkor API:</b> To‘lovdan so‘ng 5–15 soniyada hisobga tushadi.</span></div>
+                <div class="list-row"><span>🔐 <b>Parolsiz:</b> Faqat @username kerak, akkauntga kirilmaydi.</span></div>
+                <div class="list-row"><span>💎 <b>Keshbek:</b> Har bir xariddan 3% bonus balansga qaytadi.</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. PREMIUM OLISH -->
+        <section id="tab-premium" class="page-tab hidden">
+          <div class="page-head">
+            <div>
+              <h1>💎 Telegram Premium Olish</h1>
+              <p>3 oylik, 6 oylik va 12 oylik rasmiy Telegram Premium sovg‘a obunalari.</p>
+            </div>
+          </div>
+
+          <div class="grid-3" id="premium-grid"></div>
+
+          <div class="surface" style="max-width:540px;">
+            <div class="surface-title">Premium qabul qiluvchi</div>
+            <form id="prem-form">
+              <div class="field">
+                <label for="pr-plan">Tanlangan tarif</label>
+                <select id="pr-plan" class="ctrl"></select>
+              </div>
+              <div class="field">
+                <label for="pr-user">Qabul qiluvchi @username</label>
+                <input id="pr-user" type="text" class="ctrl" placeholder="@username" required />
+              </div>
+              <button type="submit" class="btn btn-neon" style="width:100%;">💎 Premium ulash</button>
+            </form>
+          </div>
+        </section>
+
+        <!-- 3. GIFT OLISH -->
+        <section id="tab-gifts" class="page-tab hidden">
+          <div class="page-head">
+            <div>
+              <h1>🎁 Telegram Gift Olish</h1>
+              <p>Profil bezagi va kolleksiya uchun eng mashhur Telegram sovg‘alari.</p>
+            </div>
+          </div>
+
+          <div class="pkg-grid" id="gifts-grid"></div>
+
+          <div class="surface" style="max-width:540px;">
+            <div class="surface-title">Gift yuborish</div>
+            <form id="gift-form">
+              <div class="field">
+                <label for="gf-item">Tanlangan Gift</label>
+                <select id="gf-item" class="ctrl"></select>
+              </div>
+              <div class="field">
+                <label for="gf-user">Qabul qiluvchi @username</label>
+                <input id="gf-user" type="text" class="ctrl" placeholder="@username" required />
+              </div>
+              <div class="field">
+                <label for="gf-msg">Tabrik matni (ixtiyoriy)</label>
+                <input id="gf-msg" type="text" class="ctrl" placeholder="Tabriklayman! 🎉" />
+              </div>
+              <button type="submit" class="btn btn-neon" style="width:100%;">🎁 Sovg‘ani yuborish</button>
+            </form>
+          </div>
+        </section>
+
+        <!-- 4. HISOB TO'LDIRISH -->
+        <section id="tab-topup" class="page-tab hidden">
+          <div class="page-head">
+            <div>
+              <h1>💳 Hisob To‘ldirish</h1>
+              <p>Kartaga pul o‘tkazing va chekni yuklang — admin tasdiqlagach balansga qo‘shiladi.</p>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="surface">
+              <div class="surface-title">To‘lov kartasi rekvizitlari</div>
+              <div class="list-row">
+                <span>💳 Karta raqami:</span>
+                <div style="display:flex;align-items:center;gap:8px;">
+                  <code class="mono" style="color:var(--cyan-neon);font-weight:700;" id="info-card">8600 0000 0000 0000</code>
+                  <button type="button" class="btn btn-soft btn-xs" id="copy-card-btn">📋</button>
+                </div>
+              </div>
+              <div class="list-row"><span>👤 Karta egasi:</span><strong id="info-holder">BEKHRUZ B.</strong></div>
+              <div class="list-row"><span>💵 Minimal summa:</span><strong id="info-min">5 000 so'm</strong></div>
+              <p style="font-size:12.5px;color:var(--text-sub);margin-top:10px;" id="info-note">To‘lov qilgach chek rasmini yuklang.</p>
+            </div>
+
+            <div class="surface">
+              <div class="surface-title">Chek yuborish</div>
+              <form id="topup-form">
+                <div class="field">
+                  <label for="topup-sum">O‘tkazilgan summa (so‘m)</label>
+                  <input id="topup-sum" type="number" class="ctrl" placeholder="50000" required />
+                </div>
+                <div class="field">
+                  <label for="topup-file">Chek skrinshoti</label>
+                  <input id="topup-file" type="file" class="ctrl" accept="image/*,.pdf" required />
+                </div>
+                <button type="submit" class="btn btn-neon" style="width:100%;">📤 Chekni yuborish</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. BUYURTMALAR & TO'LOVLAR -->
+        <section id="tab-orders" class="page-tab hidden">
+          <div class="page-head">
+            <div>
+              <h1>🧾 Buyurtmalar & To‘lovlar Tarixi</h1>
+              <p>Barcha xaridlar va hisob to‘ldirish cheklari holati.</p>
+            </div>
+          </div>
+
+          <div class="surface" style="margin-bottom:18px;">
+            <div class="surface-title">Xaridlar tarixi (Stars / Premium / Gift)</div>
+            <div class="tbl-wrap">
+              <table>
+                <thead><tr><th>ID</th><th>Xizmat</th><th>Qabul qiluvchi</th><th>Summa</th><th>Holat</th><th>Sana</th></tr></thead>
+                <tbody id="orders-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="surface">
+            <div class="surface-title">Hisob to‘ldirish to‘lovlari</div>
+            <div class="tbl-wrap">
+              <table>
+                <thead><tr><th>ID</th><th>Summa</th><th>Chek</th><th>Holat</th><th>Sana</th></tr></thead>
+                <tbody id="topup-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. PROMO & REFERAL -->
+        <section id="tab-promo" class="page-tab hidden">
+          <div class="page-head">
+            <div>
+              <h1>🎟 Promo-kod & Referal</h1>
+              <p>Promo-kod faollashtiring yoki do‘stlaringizni taklif qilib bonus ishlang.</p>
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="surface">
+              <div class="surface-title">Promo-kod kiritish</div>
+              <form id="promo-form" style="display:flex;gap:10px;">
+                <input id="promo-inp" type="text" class="ctrl" placeholder="AERO2026" style="text-transform:uppercase;" required />
+                <button type="submit" class="btn btn-neon">Faollashtirish</button>
+              </form>
+            </div>
+            <div class="surface">
+              <div class="surface-title">Sizning referal havolangiz (<span id="ref-pct">5%</span> keshbek)</div>
+              <div style="display:flex;gap:10px;">
+                <input id="ref-url" type="text" class="ctrl" readonly />
+                <button type="button" class="btn btn-neon" id="copy-ref-btn">📋</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7. XABARLAR (SUPPORT & ADMIN XABARLARI) -->
+        <section id="tab-messages" class="page-tab hidden">
+          <div class="page-head">
+            <div>
+              <h1>💬 Xabarlar & Support</h1>
+              <p>Admin bildirishnomalari va qo‘llab-quvvatlash xizmatiga murojaat.</p>
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="surface">
+              <div class="surface-title">Adminga xabar yozish</div>
+              <form id="support-form">
+                <div class="field">
+                  <label for="sup-text">Savol yoki murojaatingiz</label>
+                  <textarea id="sup-text" class="ctrl" placeholder="Muammo yoki savolingizni yozing..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-neon">📨 Yuborish</button>
+              </form>
+            </div>
+            <div class="surface">
+              <div class="surface-title">Kelgan xabarlar</div>
+              <div id="inbox-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 8. ADMIN PANEL -->
+        <section id="tab-admin" class="page-tab hidden">
+          <div class="page-head">
+            <div>
+              <h1>🛠 Admin Panel</h1>
+              <p>To‘lovlar, karta sozlama, API sozlamalar, narxlar, xabar yuborish va foydalanuvchilar.</p>
+            </div>
+            <button type="button" class="btn btn-soft" id="act-backup">💾 Zaxira nusxa (JSON)</button>
+          </div>
+
+          <div class="grid-3">
+            <div class="surface">
+              <div class="surface-title">Jami tushum <span>💰</span></div>
+              <div class="kpi-num" id="adm-rev">0 so'm</div>
+              <div class="kpi-sub">Tasdiqlangan to‘lovlar</div>
+            </div>
+            <div class="surface">
+              <div class="surface-title">Kutilayotgan to‘lovlar <span>⏳</span></div>
+              <div class="kpi-num" id="adm-pend">0</div>
+              <div class="kpi-sub">Buyurtmalar: <strong id="adm-ord-cnt">0</strong> ta</div>
+            </div>
+            <div class="surface">
+              <div class="surface-title">API & Tizim holati <span>⚡</span></div>
+              <div class="kpi-num" id="adm-api-st">ONLINE</div>
+              <div class="kpi-sub">Texnik ishlar: <strong id="adm-maint-st">O‘CHIQ</strong></div>
+            </div>
+          </div>
+
+          <div class="surface">
+            <div class="surface-title">Admin boshqaruv bo‘limlari</div>
+            <div class="admin-toolbar">
+              <button type="button" class="btn btn-neon btn-xs" data-adm="topups">💳 To‘lovlar (Cheklar)</button>
+              <button type="button" class="btn btn-soft btn-xs" data-adm="orders">📦 Buyurtmalar</button>
+              <button type="button" class="btn btn-soft btn-xs" data-adm="card">🏦 Karta sozlama</button>
+              <button type="button" class="btn btn-soft btn-xs" data-adm="api">🔌 API sozlamalar</button>
+              <button type="button" class="btn btn-soft btn-xs" data-adm="prices">🏷 Narxlar sozlama</button>
+              <button type="button" class="btn btn-soft btn-xs" data-adm="message">📢 Xabar yuborish</button>
+              <button type="button" class="btn btn-soft btn-xs" data-adm="users">👤 Foydalanuvchilar</button>
+              <button type="button" class="btn btn-soft btn-xs" data-adm="promo">🎟 Promo yaratish</button>
+              <button type="button" class="btn btn-red btn-xs" data-adm="maint">🔧 Texnik ishlar</button>
+            </div>
+            <div id="admin-stage"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    const STORE_KEY = "aero_stars_gift_store_v1";
+
+    function money(n) {
+      return Number(n || 0).toLocaleString("ru-RU").replace(/,/g, " ") + " so'm";
+    }
+
+    function stamp() {
+      return new Date().toISOString().replace("T", " ").slice(0, 16);
+    }
+
+    function toast(msg, error = false) {
+      const stack = document.getElementById("toast-stack");
+      const el = document.createElement("div");
+      el.className = "toast-msg" + (error ? " error" : "");
+      el.textContent = msg;
+      stack.appendChild(el);
+      setTimeout(() => el.remove(), 3200);
+    }
+
+    function seedState() {
+      return {
+        uid: null,
+        tab: "stars",
+        admTab: "topups",
+        settings: {
+          card: "8600 0000 0000 0000",
+          holder: "BEKHRUZ B.",
+          note: "To‘lov qilgach chek skrinshotini yuklang.",
+          min_topup: 5000,
+          star_price: 240,
+          cashback_pct: 3,
+          ref_pct: 5,
+          maintenance: false,
+          api_provider: "Fragment / Split Auto-API",
+          api_url: "https://api.fragment-gateway.uz/v1/send",
+          api_key: "sk_live_aero_982347192837",
+          bot_token: "9073162270:AAHH-ifmxECwMuqXBHGaIm90Jp0vwm_Jn24",
+          auto_deliver: true
+        },
+        premiumPlans: [
+          { id: "p3", name: "Telegram Premium · 3 Oy", months: 3, price: 155000, badge: "Ommabop" },
+          { id: "p6", name: "Telegram Premium · 6 Oy", months: 6, price: 215000, badge: "Tejamkor" },
+          { id: "p12", name: "Telegram Premium · 12 Oy", months: 12, price: 385000, badge: "Eng foydali" }
+        ],
+        gifts: [
+          { id: "g1", icon: "🧸", name: "Plush Bear", stars: 15, price: 5000 },
+          { id: "g2", icon: "💝", name: "Heart Box", stars: 15, price: 5000 },
+          { id: "g3", icon: "🌹", name: "Red Rose", stars: 25, price: 8000 },
+          { id: "g4", icon: "🎂", name: "Birthday Cake", stars: 50, price: 14000 },
+          { id: "g5", icon: "🍾", name: "Champagne", stars: 50, price: 14000 },
+          { id: "g6", icon: "🏆", name: "Golden Trophy", stars: 100, price: 26000 },
+          { id: "g7", icon: "💍", name: "Diamond Ring", stars: 100, price: 26000 },
+          { id: "g8", icon: "💎", name: "Blue Diamond", stars: 100, price: 27000 }
+        ],
+        promos: [
+          { code: "AERO2026", amount: 10000, max_uses: 100, used: 1, active: true }
+        ],
+        promoUsed: [],
+        topups: [
+          { id: 101, uid: 872614, user_name: "Bekhruz", amount: 100000, file: "uzum_chek.jpg", status: "approved", date: stamp() }
+        ],
+        orders: [
+          { id: 5001, uid: 872614, type: "Stars", title: "100 ⭐ Stars", target: "@bhrz_x", amount: 24000, status: "Bajarildi", date: stamp() }
+        ],
+        messages: [
+          { id: 1, to: "all", from: "Admin", text: "Xush kelibsiz! Stars va Giftlar 24/7 avtomatik rejimda ishlamoqda.", date: stamp(), readBy: [] }
+        ],
+        users: [
+          { id: 872614, name: "Bekhruz", tg: "@bhrz_x", balance: 150000, admin: true, banned: false, created: stamp().slice(0, 10) }
+        ]
+      };
+    }
+
+    let db = loadDb();
+
+    function loadDb() {
+      try {
+        const raw = localStorage.getItem(STORE_KEY);
+        if (raw) return { ...seedState(), ...JSON.parse(raw) };
+      } catch (_) {}
+      return seedState();
+    }
+
+    function saveDb() {
+      localStorage.setItem(STORE_KEY, JSON.stringify(db));
+    }
+
+    function me() {
+      return db.users.find(u => u.id === db.uid) || null;
+    }
+
+    // ================= AUTH =================
+    document.getElementById("auth-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("inp-name").value.trim();
+      let tg = document.getElementById("inp-tg").value.trim();
+      if (!tg.startsWith("@")) tg = "@" + tg;
+
+      let u = db.users.find(x => x.tg.toLowerCase() === tg.toLowerCase());
+      if (!u) {
+        u = {
+          id: Math.floor(100000 + Math.random() * 899999),
+          name: name || tg.slice(1),
+          tg,
+          balance: 0,
+          admin: db.users.length === 0,
+          banned: false,
+          created: stamp().slice(0, 10)
+        };
+        db.users.push(u);
+      } else if (name) {
+        u.name = name;
+      }
+
+      if (u.banned) return toast("🚫 Sizning hisobingiz bloklangan!", true);
+      if (db.settings.maintenance && !u.admin) return toast("🔧 Texnik ishlar olib borilmoqda!", true);
+
+      db.uid = u.id;
+      saveDb();
+      openApp();
+      toast(`Xush kelibsiz, ${u.name}!`);
+    });
+
+    document.getElementById("signout-btn").addEventListener("click", () => {
+      db.uid = null;
+      saveDb();
+      document.getElementById("app-view").classList.add("hidden");
+      document.getElementById("auth-view").classList.remove("hidden");
+    });
+
+    window.addEventListener("load", () => {
+      const u = me();
+      if (u && !u.banned) openApp();
+    });
+
+    function openApp() {
+      document.getElementById("auth-view").classList.add("hidden");
+      document.getElementById("app-view").classList.remove("hidden");
+      goTab(db.tab || "stars");
+    }
+
+    function goTab(tabName) {
+      const u = me();
+      if (tabName === "admin" && !u?.admin) {
+        toast("Admin panel faqat adminlar uchun!", true);
+        tabName = "stars";
+      }
+      db.tab = tabName;
+      saveDb();
+
+      document.querySelectorAll(".page-tab").forEach(el => el.classList.add("hidden"));
+      document.getElementById("tab-" + tabName)?.classList.remove("hidden");
+
+      document.querySelectorAll(".nav-item").forEach(el => {
+        el.classList.toggle("active", el.dataset.tab === tabName);
+      });
+
+      document.getElementById("rail").classList.remove("open");
+      renderAll();
+    }
+
+    document.querySelectorAll(".nav-item[data-tab]").forEach(btn => {
+      btn.addEventListener("click", () => goTab(btn.dataset.tab));
+    });
+
+    document.getElementById("rail-open").addEventListener("click", () => {
+      document.getElementById("rail").classList.add("open");
+      document.getElementById("rail-close").style.display = "inline-flex";
+    });
+    document.getElementById("rail-close").addEventListener("click", () => {
+      document.getElementById("rail").classList.remove("open");
+    });
+
+    // ================= RENDER ALL =================
+    function renderAll() {
+      const u = me();
+      if (!u) return;
+
+      document.getElementById("hdr-bal").textContent = money(u.balance);
+      document.getElementById("hdr-rate").textContent = money(db.settings.star_price);
+      document.getElementById("hdr-name").textContent = u.name + (u.admin ? " · Admin" : "");
+      document.getElementById("hdr-tg").textContent = u.tg;
+      document.getElementById("hdr-pfp").textContent = (u.name || "U")[0].toUpperCase();
+
+      document.getElementById("admin-nav-item").classList.toggle("hidden", !u.admin);
+      document.getElementById("admin-sec-title").classList.toggle("hidden", !u.admin);
+      document.getElementById("maint-alert").classList.toggle("hidden", !db.settings.maintenance);
+
+      const userMsgs = db.messages.filter(m => m.to === "all" || m.to === u.id);
+      document.getElementById("msg-badge").textContent = userMsgs.length;
+
+      renderStars(u);
+      renderPremium(u);
+      renderGifts(u);
+      renderTopup();
+      renderOrders(u);
+      renderPromoRef(u);
+      renderMessages(u);
+      if (u.admin) renderAdmin();
+    }
+
+    // ================= 1. STARS =================
+    function renderStars(u) {
+      const rate = Number(db.settings.star_price || 240);
+      document.getElementById("stars-unit-price").textContent = money(rate);
+
+      const packs = [50, 100, 250, 500, 1000, 2500];
+      document.getElementById("stars-packages").innerHTML = packs.map((q, idx) => `
+        <div class="pkg-card" onclick="pickStars(${q})">
+          <div>
+            <span class="pkg-tag">${idx === 2 ? "🔥 Ommabop" : "⭐ Paket"}</span>
+            <div class="pkg-title" style="margin-top:8px;">${q.toLocaleString("ru-RU")} Stars</div>
+          </div>
+          <div class="pkg-price">${money(q * rate)}</div>
+        </div>
+      `).join("");
+
+      const stUser = document.getElementById("st-user");
+      if (!stUser.value) stUser.value = u.tg;
+      calcStarsTotal();
+    }
+
+    window.pickStars = function(qty) {
+      document.getElementById("st-qty").value = qty;
+      calcStarsTotal();
+      toast(`⭐ ${qty} Stars tanlandi`);
+    };
+
+    function calcStarsTotal() {
+      const qty = Math.max(0, Number(document.getElementById("st-qty").value || 0));
+      const rate = Number(db.settings.star_price || 240);
+      document.getElementById("st-total").textContent = money(qty * rate);
+    }
+
+    document.getElementById("st-qty").addEventListener("input", calcStarsTotal);
+
+    document.getElementById("stars-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const u = me();
+      if (db.settings.maintenance && !u.admin) return toast("🔧 Texnik ishlar ketmoqda!", true);
+      let target = document.getElementById("st-user").value.trim();
+      if (!target.startsWith("@")) target = "@" + target;
+      const qty = Number(document.getElementById("st-qty").value);
+      const total = qty * Number(db.settings.star_price || 240);
+
+      if (qty < 50) return toast("Minimal 50 Stars!", true);
+      if (u.balance < total) return toast("❌ Balansda mablag' yetarli emas!", true);
+
+      u.balance -= total;
+      const cb = Math.round(total * Number(db.settings.cashback_pct || 0) / 100);
+      if (cb > 0) u.balance += cb;
+
+      const id = db.orders.length ? Math.max(...db.orders.map(o => o.id)) + 1 : 5001;
+      db.orders.unshift({
+        id,
+        uid: u.id,
+        type: "Stars",
+        title: `${qty} ⭐ Stars`,
+        target,
+        amount: total,
+        status: db.settings.auto_deliver ? "Bajarildi" : "Jarayonda",
+        date: stamp()
+      });
+      saveDb();
+      renderAll();
+      toast(`✅ ${qty} Stars ${target} ga yuborildi! (+${money(cb)} keshbek)`);
+    });
+
+    // ================= 2. PREMIUM =================
+    function renderPremium(u) {
+      document.getElementById("premium-grid").innerHTML = db.premiumPlans.map(p => `
+        <div class="pkg-card" onclick="pickPrem('${p.id}')">
+          <div>
+            <span class="pkg-tag">💎 ${p.badge}</span>
+            <div class="pkg-title" style="margin-top:8px;">${p.name}</div>
+            <p style="font-size:12.5px;color:var(--text-sub);margin-top:6px;">4 GB fayl, tezkor yuklash, eksklyuziv stikerlar va reklamasiz Telegram.</p>
+          </div>
+          <div class="pkg-price">${money(p.price)}</div>
+        </div>
+      `).join("");
+
+      const sel = document.getElementById("pr-plan");
+      sel.innerHTML = db.premiumPlans.map(p => `<option value="${p.id}">${p.name} — ${money(p.price)}</option>`).join("");
+      const prUser = document.getElementById("pr-user");
+      if (!prUser.value) prUser.value = u.tg;
+    }
+
+    window.pickPrem = function(id) {
+      document.getElementById("pr-plan").value = id;
+      toast("💎 Tarif tanlandi");
+    };
+
+    document.getElementById("prem-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const u = me();
+      if (db.settings.maintenance && !u.admin) return toast("🔧 Texnik ishlar ketmoqda!", true);
+      const pid = document.getElementById("pr-plan").value;
+      const plan = db.premiumPlans.find(x => x.id === pid);
+      let target = document.getElementById("pr-user").value.trim();
+      if (!target.startsWith("@")) target = "@" + target;
+      if (!plan) return;
+      if (u.balance < plan.price) return toast("❌ Balansda mablag' yetarli emas!", true);
+
+      u.balance -= plan.price;
+      const id = db.orders.length ? Math.max(...db.orders.map(o => o.id)) + 1 : 5001;
+      db.orders.unshift({
+        id,
+        uid: u.id,
+        type: "Premium",
+        title: plan.name,
+        target,
+        amount: plan.price,
+        status: db.settings.auto_deliver ? "Bajarildi" : "Jarayonda",
+        date: stamp()
+      });
+      saveDb();
+      renderAll();
+      toast(`💎 ${plan.name} ${target} uchun faollashtirildi!`);
+    });
+
+    // ================= 3. GIFTS =================
+    function renderGifts(u) {
+      document.getElementById("gifts-grid").innerHTML = db.gifts.map(g => `
+        <div class="pkg-card" onclick="pickGift('${g.id}')">
+          <div>
+            <span class="pkg-tag">${g.stars} ⭐</span>
+            <div style="font-size:34px;margin:10px 0 4px;">${g.icon}</div>
+            <div class="pkg-title">${g.name}</div>
+          </div>
+          <div class="pkg-price">${money(g.price)}</div>
+        </div>
+      `).join("");
+
+      const sel = document.getElementById("gf-item");
+      sel.innerHTML = db.gifts.map(g => `<option value="${g.id}">${g.icon} ${g.name} (${g.stars} ⭐) — ${money(g.price)}</option>`).join("");
+      const gfUser = document.getElementById("gf-user");
+      if (!gfUser.value) gfUser.value = u.tg;
+    }
+
+    window.pickGift = function(id) {
+      document.getElementById("gf-item").value = id;
+      toast("🎁 Gift tanlandi");
+    };
+
+    document.getElementById("gift-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const u = me();
+      if (db.settings.maintenance && !u.admin) return toast("🔧 Texnik ishlar ketmoqda!", true);
+      const gid = document.getElementById("gf-item").value;
+      const g = db.gifts.find(x => x.id === gid);
+      let target = document.getElementById("gf-user").value.trim();
+      if (!target.startsWith("@")) target = "@" + target;
+      if (!g) return;
+      if (u.balance < g.price) return toast("❌ Balansda mablag' yetarli emas!", true);
+
+      u.balance -= g.price;
+      const id = db.orders.length ? Math.max(...db.orders.map(o => o.id)) + 1 : 5001;
+      db.orders.unshift({
+        id,
+        uid: u.id,
+        type: "Gift",
+        title: `${g.icon} ${g.name}`,
+        target,
+        amount: g.price,
+        status: db.settings.auto_deliver ? "Bajarildi" : "Jarayonda",
+        date: stamp()
+      });
+      saveDb();
+      renderAll();
+      toast(`🎁 ${g.icon} ${g.name} ${target} ga yuborildi!`);
+    });
+
+    // ================= 4. TOPUP =================
+    function renderTopup() {
+      document.getElementById("info-card").textContent = db.settings.card;
+      document.getElementById("info-holder").textContent = db.settings.holder;
+      document.getElementById("info-min").textContent = money(db.settings.min_topup);
+      document.getElementById("info-note").textContent = db.settings.note;
+    }
+
+    document.getElementById("copy-card-btn").addEventListener("click", () => {
+      navigator.clipboard?.writeText(db.settings.card.replace(/\s+/g, ""));
+      toast("📋 Karta raqami nusxalandi");
+    });
+
+    document.getElementById("topup-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const u = me();
+      const amount = Number(document.getElementById("topup-sum").value);
+      const f = document.getElementById("topup-file").files[0];
+      const min = Number(db.settings.min_topup || 5000);
+      if (isNaN(amount) || amount < min) return toast(`Minimal summa ${money(min)}!`, true);
+
+      const id = db.topups.length ? Math.max(...db.topups.map(t => t.id)) + 1 : 101;
+      db.topups.unshift({
+        id,
+        uid: u.id,
+        user_name: u.name,
+        amount,
+        file: f?.name || "chek.jpg",
+        status: "pending",
+        date: stamp()
+      });
+      saveDb();
+      e.target.reset();
+      renderAll();
+      toast(`✅ #${id} chek yuborildi! Admin tasdiqlashini kuting.`);
+    });
+
+    // ================= 5. ORDERS & PAYMENTS =================
+    function renderOrders(u) {
+      const myOrders = db.orders.filter(o => o.uid === u.id);
+      document.getElementById("orders-tbody").innerHTML = myOrders.length ? myOrders.map(o => `
+        <tr>
+          <td class="mono">#${o.id}</td>
+          <td><b>${o.title}</b></td>
+          <td class="mono">${o.target}</td>
+          <td><b>${money(o.amount)}</b></td>
+          <td><span class="badge ${o.status === "Bajarildi" ? "badge-ok" : "badge-wait"}">${o.status}</span></td>
+          <td>${o.date}</td>
+        </tr>
+      `).join("") : `<tr><td colspan="6" style="color:var(--text-dim);">Hali buyurtmalar yo‘q.</td></tr>`;
+
+      const myTopups = db.topups.filter(t => t.uid === u.id);
+      document.getElementById("topup-tbody").innerHTML = myTopups.length ? myTopups.map(t => `
+        <tr>
+          <td class="mono">#${t.id}</td>
+          <td><b>${money(t.amount)}</b></td>
+          <td>${t.file}</td>
+          <td>
+            <span class="badge ${t.status === "approved" ? "badge-ok" : t.status === "rejected" ? "badge-no" : "badge-wait"}">
+              ${t.status === "approved" ? "Tasdiqlandi" : t.status === "rejected" ? "Rad etildi" : "Kutilmoqda"}
+            </span>
+          </td>
+          <td>${t.date}</td>
+        </tr>
+      `).join("") : `<tr><td colspan="5" style="color:var(--text-dim);">To‘lov cheklari yo‘q.</td></tr>`;
+    }
+
+    // ================= 6. PROMO & REF =================
+    function renderPromoRef(u) {
+      document.getElementById("ref-pct").textContent = db.settings.ref_pct + "%";
+      document.getElementById("ref-url").value = `${location.origin}${location.pathname}?ref=${u.id}`;
+    }
+
+    document.getElementById("copy-ref-btn").addEventListener("click", () => {
+      navigator.clipboard?.writeText(document.getElementById("ref-url").value);
+      toast("📋 Referal havola nusxalandi");
+    });
+
+    document.getElementById("promo-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const u = me();
+      const code = document.getElementById("promo-inp").value.trim().toUpperCase();
+      const p = db.promos.find(x => x.code === code && x.active);
+      if (!p) return toast("❌ Promo-kod topilmadi!", true);
+      if (db.promoUsed.some(x => x.uid === u.id && x.code === code)) return toast("❌ Bu kodni ishlatgansiz!", true);
+      if (p.used >= p.max_uses) return toast("❌ Promo limiti tugagan!", true);
+
+      p.used += 1;
+      db.promoUsed.push({ uid: u.id, code });
+      u.balance += p.amount;
+      saveDb();
+      document.getElementById("promo-inp").value = "";
+      renderAll();
+      toast(`🎉 +${money(p.amount)} balansga qo‘shildi!`);
+    });
+
+    // ================= 7. MESSAGES =================
+    function renderMessages(u) {
+      const list = db.messages.filter(m => m.to === "all" || m.to === u.id);
+      document.getElementById("inbox-list").innerHTML = list.length ? list.map(m => `
+        <div class="list-row" style="flex-direction:column;align-items:flex-start;gap:4px;">
+          <div style="display:flex;justify-content:space-between;width:100%;font-size:12px;color:var(--cyan-neon);">
+            <b>📩 ${m.from}</b>
+            <span style="color:var(--text-dim);">${m.date}</span>
+          </div>
+          <div style="font-size:13.5px;line-height:1.5;">${m.text}</div>
+        </div>
+      `).join("") : `<p style="font-size:13px;color:var(--text-dim);">Xabarlar yo‘q.</p>`;
+    }
+
+    document.getElementById("support-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const u = me();
+      const txt = document.getElementById("sup-text").value.trim();
+      if (!txt) return;
+      db.messages.unshift({
+        id: Date.now(),
+        to: "admin",
+        from: `${u.name} (${u.tg})`,
+        text: txt,
+        date: stamp()
+      });
+      saveDb();
+      e.target.reset();
+      renderAll();
+      toast("📨 Xabaringiz adminga yuborildi!");
+    });
+
+    // ================= 8. ADMIN PANEL =================
+    function renderAdmin() {
+      const rev = db.topups.filter(t => t.status === "approved").reduce((s, x) => s + x.amount, 0);
+      document.getElementById("adm-rev").textContent = money(rev);
+      document.getElementById("adm-pend").textContent = db.topups.filter(t => t.status === "pending").length;
+      document.getElementById("adm-ord-cnt").textContent = db.orders.length;
+      document.getElementById("adm-api-st").textContent = db.settings.auto_deliver ? "AUTO ON" : "MANUAL";
+      document.getElementById("adm-maint-st").textContent = db.settings.maintenance ? "YONIQ" : "O‘CHIQ";
+      renderAdminStage(db.admTab || "topups");
+    }
+
+    document.querySelectorAll("[data-adm]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const key = btn.dataset.adm;
+        if (key === "maint") {
+          db.settings.maintenance = !db.settings.maintenance;
+          saveDb();
+          renderAll();
+          toast("Texnik ishlar: " + (db.settings.maintenance ? "YONIQ" : "O‘CHIQ"));
+          return;
+        }
+        db.admTab = key;
+        saveDb();
+        renderAdminStage(key);
+      });
+    });
+
+    function renderAdminStage(key) {
+      const st = document.getElementById("admin-stage");
+
+      if (key === "topups") {
+        st.innerHTML = `
+          <h3 style="font-size:15px;margin-bottom:10px;">💳 To‘lovlar (Cheklarni tasdiqlash)</h3>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>#</th><th>Foydalanuvchi</th><th>Summa</th><th>Chek</th><th>Holat</th><th>Amal</th></tr></thead>
+              <tbody>
+                ${db.topups.map(t => `
+                  <tr>
+                    <td class="mono">#${t.id}</td>
+                    <td>${t.user_name} (${t.uid})</td>
+                    <td><b>${money(t.amount)}</b></td>
+                    <td>${t.file}</td>
+                    <td>${t.status}</td>
+                    <td>
+                      ${t.status === "pending" ? `
+                        <button type="button" class="btn btn-neon btn-xs" onclick="admApprove(${t.id})">✅ Tasdiqlash</button>
+                        <button type="button" class="btn btn-red btn-xs" onclick="admReject(${t.id})">❌ Rad</button>
+                      ` : "-"}
+                    </td>
+                  </tr>
+                `).join("")}
+              </tbody>
+            </table>
+          </div>
+        `;
+      }
+
+      else if (key === "orders") {
+        st.innerHTML = `
+          <h3 style="font-size:15px;margin-bottom:10px;">📦 Barcha buyurtmalar</h3>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>#</th><th>Xizmat</th><th>Qabul qiluvchi</th><th>Summa</th><th>Holat</th><th>Amal</th></tr></thead>
+              <tbody>
+                ${db.orders.map(o => `
+                  <tr>
+                    <td class="mono">#${o.id}</td>
+                    <td>${o.title}</td>
+                    <td class="mono">${o.target}</td>
+                    <td>${money(o.amount)}</td>
+                    <td>${o.status}</td>
+                    <td>
+                      ${o.status !== "Bajarildi" ? `<button type="button" class="btn btn-neon btn-xs" onclick="admDoneOrder(${o.id})">✅ Bajarildi</button>` : "✓"}
+                    </td>
+                  </tr>
+                `).join("")}
+              </tbody>
+            </table>
+          </div>
+        `;
+      }
+
+      else if (key === "card") {
+        st.innerHTML = `
+          <h3 style="font-size:15px;margin-bottom:10px;">🏦 Karta sozlamalari</h3>
+          <div style="display:grid;gap:10px;max-width:440px;">
+            <div class="field"><label>Karta raqami</label><input id="c-num" type="text" class="ctrl" value="${db.settings.card}" /></div>
+            <div class="field"><label>Karta egasi</label><input id="c-hol" type="text" class="ctrl" value="${db.settings.holder}" /></div>
+            <div class="field"><label>Minimal to‘lov (so‘m)</label><input id="c-min" type="number" class="ctrl" value="${db.settings.min_topup}" /></div>
+            <div class="field"><label>Eslatma matni</label><input id="c-not" type="text" class="ctrl" value="${db.settings.note}" /></div>
+            <button type="button" class="btn btn-neon" id="save-card-btn">💾 Karta ma’lumotlarini saqlash</button>
+          </div>
+        `;
+        document.getElementById("save-card-btn").addEventListener("click", () => {
+          db.settings.card = document.getElementById("c-num").value.trim();
+          db.settings.holder = document.getElementById("c-hol").value.trim();
+          db.settings.min_topup = Number(document.getElementById("c-min").value || 5000);
+          db.settings.note = document.getElementById("c-not").value.trim();
+          saveDb();
+          renderAll();
+          toast("✅ Karta sozlamalari saqlandi!");
+        });
+      }
+
+      else if (key === "api") {
+        st.innerHTML = `
+          <h3 style="font-size:15px;margin-bottom:10px;">🔌 API Sozlamalar (Fragment / Bot Gateway)</h3>
+          <div style="display:grid;gap:10px;max-width:520px;">
+            <div class="field"><label>API Provayder</label><input id="a-prov" type="text" class="ctrl" value="${db.settings.api_provider}" /></div>
+            <div class="field"><label>API Endpoint URL</label><input id="a-url" type="text" class="ctrl mono" value="${db.settings.api_url}" /></div>
+            <div class="field"><label>API Secret Key</label><input id="a-key" type="text" class="ctrl mono" value="${db.settings.api_key}" /></div>
+            <div class="field"><label>Telegram Bot Token</label><input id="a-tok" type="text" class="ctrl mono" value="${db.settings.bot_token}" /></div>
+            <div class="list-row">
+              <span>⚡ Avtomatik API yetkazish</span>
+              <button type="button" class="btn btn-xs ${db.settings.auto_deliver ? "btn-neon" : "btn-soft"}" id="tog-auto-api">
+                ${db.settings.auto_deliver ? "YONIQ" : "O‘CHIQ"}
+              </button>
+            </div>
+            <button type="button" class="btn btn-neon" id="save-api-btn">💾 API sozlamalarni saqlash</button>
+          </div>
+        `;
+        document.getElementById("tog-auto-api").addEventListener("click", () => {
+          db.settings.auto_deliver = !db.settings.auto_deliver;
+          saveDb();
+          renderAdmin();
+        });
+        document.getElementById("save-api-btn").addEventListener("click", () => {
+          db.settings.api_provider = document.getElementById("a-prov").value.trim();
+          db.settings.api_url = document.getElementById("a-url").value.trim();
+          db.settings.api_key = document.getElementById("a-key").value.trim();
+          db.settings.bot_token = document.getElementById("a-tok").value.trim();
+          saveDb();
+          renderAll();
+          toast("✅ API sozlamalari saqlandi!");
+        });
+      }
+
+      else if (key === "prices") {
+        st.innerHTML = `
+          <h3 style="font-size:15px;margin-bottom:10px;">🏷 Narxlar & Keshbek sozlama</h3>
+          <div style="display:grid;gap:10px;max-width:440px;">
+            <div class="field"><label>1 Star narxi (so‘m)</label><input id="pr-star" type="number" class="ctrl" value="${db.settings.star_price}" /></div>
+            <div class="field"><label>Premium 3 oy (so‘m)</label><input id="pr-3" type="number" class="ctrl" value="${db.premiumPlans[0].price}" /></div>
+            <div class="field"><label>Premium 6 oy (so‘m)</label><input id="pr-6" type="number" class="ctrl" value="${db.premiumPlans[1].price}" /></div>
+            <div class="field"><label>Premium 12 oy (so‘m)</label><input id="pr-12" type="number" class="ctrl" value="${db.premiumPlans[2].price}" /></div>
+            <div class="field"><label>Keshbek (%)</label><input id="pr-cb" type="number" class="ctrl" value="${db.settings.cashback_pct}" /></div>
+            <button type="button" class="btn btn-neon" id="save-pr-btn">💾 Narxlarni yangilash</button>
+          </div>
+        `;
+        document.getElementById("save-pr-btn").addEventListener("click", () => {
+          db.settings.star_price = Number(document.getElementById("pr-star").value || 240);
+          db.premiumPlans[0].price = Number(document.getElementById("pr-3").value || 155000);
+          db.premiumPlans[1].price = Number(document.getElementById("pr-6").value || 215000);
+          db.premiumPlans[2].price = Number(document.getElementById("pr-12").value || 385000);
+          db.settings.cashback_pct = Number(document.getElementById("pr-cb").value || 0);
+          saveDb();
+          renderAll();
+          toast("✅ Narxlar yangilandi!");
+        });
+      }
+
+      else if (key === "message") {
+        const userInq = db.messages.filter(m => m.to === "admin");
+        st.innerHTML = `
+          <h3 style="font-size:15px;margin-bottom:10px;">📢 Barcha foydalanuvchilarga xabar yuborish</h3>
+          <div style="max-width:520px;margin-bottom:18px;">
+            <textarea id="adm-msg-txt" class="ctrl" placeholder="Aksiya yoki yangilik matnini yozing..."></textarea>
+            <button type="button" class="btn btn-neon" style="margin-top:10px;" id="send-msg-btn">📤 Xabar yuborish</button>
+          </div>
+          <h4 style="font-size:14px;margin-bottom:8px;">📩 Foydalanuvchilardan kelgan murojaatlar (${userInq.length})</h4>
+          ${userInq.length ? userInq.map(m => `
+            <div class="list-row">
+              <div><b>${m.from}</b>: ${m.text}<div style="font-size:11px;color:var(--text-dim);">${m.date}</div></div>
+            </div>
+          `).join("") : `<p style="font-size:13px;color:var(--text-dim);">Murojaatlar yo‘q.</p>`}
+        `;
+        document.getElementById("send-msg-btn").addEventListener("click", () => {
+          const txt = document.getElementById("adm-msg-txt").value.trim();
+          if (!txt) return toast("Xabar matnini yozing!", true);
+          db.messages.unshift({ id: Date.now(), to: "all", from: "Admin", text: txt, date: stamp() });
+          saveDb();
+          renderAll();
+          toast("✅ Xabar barchaga yuborildi!");
+        });
+      }
+
+      else if (key === "users") {
+        st.innerHTML = `
+          <h3 style="font-size:15px;margin-bottom:10px;">👤 Foydalanuvchilar & Balans</h3>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>ID</th><th>Ism / TG</th><th>Balans</th><th>Amal</th></tr></thead>
+              <tbody>
+                ${db.users.map(u => `
+                  <tr>
+                    <td class="mono">${u.id}</td>
+                    <td><b>${u.name}</b> (${u.tg})</td>
+                    <td>${money(u.balance)}</td>
+                    <td>
+                      <button type="button" class="btn btn-neon btn-xs" onclick="admGiveBal(${u.id})">+ Balans</button>
+                      <button type="button" class="btn btn-red btn-xs" onclick="admBanUser(${u.id})">${u.banned ? "Unban" : "Ban"}</button>
+                    </td>
+                  </tr>
+                `).join("")}
+              </tbody>
+            </table>
+          </div>
+        `;
+      }
+
+      else if (key === "promo") {
+        st.innerHTML = `
+          <h3 style="font-size:15px;margin-bottom:10px;">🎟 Yangi promo-kod yaratish</h3>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <input id="np-code" type="text" class="ctrl" placeholder="KOD" style="max-width:160px;text-transform:uppercase;" />
+            <input id="np-amt" type="number" class="ctrl" placeholder="Bonus (so‘m)" style="max-width:160px;" />
+            <input id="np-lim" type="number" class="ctrl" placeholder="Limit" style="max-width:120px;" />
+            <button type="button" class="btn btn-neon" id="np-go">Yaratish</button>
+          </div>
+        `;
+        document.getElementById("np-go").addEventListener("click", () => {
+          const code = document.getElementById("np-code").value.trim().toUpperCase();
+          const amount = Number(document.getElementById("np-amt").value);
+          const max_uses = Number(document.getElementById("np-lim").value || 50);
+          if (!code || isNaN(amount)) return toast("Ma'lumotlarni to'ldiring!", true);
+          db.promos.unshift({ code, amount, max_uses, used: 0, active: true });
+          saveDb();
+          toast(`✅ ${code} promo-kodi yaratildi!`);
+        });
+      }
+    }
+
+    window.admApprove = function(id) {
+      const t = db.topups.find(x => x.id === id && x.status === "pending");
+      if (!t) return;
+      t.status = "approved";
+      const u = db.users.find(x => x.id === t.uid);
+      if (u) u.balance += t.amount;
+      saveDb();
+      renderAll();
+      toast(`✅ #${id} chek tasdiqlandi!`);
+    };
+
+    window.admReject = function(id) {
+      const t = db.topups.find(x => x.id === id && x.status === "pending");
+      if (!t) return;
+      t.status = "rejected";
+      saveDb();
+      renderAll();
+      toast(`❌ #${id} chek rad etildi`);
+    };
+
+    window.admDoneOrder = function(id) {
+      const o = db.orders.find(x => x.id === id);
+      if (!o) return;
+      o.status = "Bajarildi";
+      saveDb();
+      renderAll();
+      toast(`✅ Buyurtma #${id} bajarildi`);
+    };
+
+    window.admGiveBal = function(uid) {
+      const u = db.users.find(x => x.id === uid);
+      if (!u) return;
+      const val = Number(prompt(`${u.name} balansiga qo'shiladigan summa (so'm):`, "25000"));
+      if (isNaN(val) || !val) return;
+      u.balance += val;
+      saveDb();
+      renderAll();
+      toast(`✅ ${u.name} balansiga ${money(val)} qo'shildi`);
+    };
+
+    window.admBanUser = function(uid) {
+      const u = db.users.find(x => x.id === uid);
+      if (!u || u.id === me().id) return;
+      u.banned = !u.banned;
+      saveDb();
+      renderAll();
+      toast(u.banned ? "🚫 Bloklandi" : "✅ Blokdan chiqarildi");
+    };
+
+    document.getElementById("act-backup").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(db, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `aero_store_backup_${Date.now()}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      toast("💾 Zaxira fayl yuklab olindi");
+    });
+  </script>
+</body>
+</html>
